@@ -1,0 +1,9 @@
+<ul class="list-inline" markdown="0">
+  {% if page.lang == 'zh' %}
+  <li><strong><a href="{{ '/lab-tour/' | relative_url }}">实验室全景导览（Lab Tour）</a></strong></li>
+  <li><strong><a href="{{ '/lab-gta/' | relative_url }}">3D 互动实验室导览</a></strong></li>
+  {% else %}
+  <li><strong><a href="{{ '/lab-tour/' | relative_url }}">Lab Tour (360°)</a></strong></li>
+  <li><strong><a href="{{ '/lab-gta/' | relative_url }}">Interactive 3D Lab Tour</a></strong></li>
+  {% endif %}
+</ul>

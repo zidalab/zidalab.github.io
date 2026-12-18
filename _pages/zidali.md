@@ -53,5 +53,12 @@ Departmental Fellowship, Mechanical Engineering, University of Michigan (2013-20
 Provincial Honored Graduate, Department of Education, Anhui Province, China (2012)<br>
 National Scholarship, Ministry of Education, China (2011)
 </div>
+
+<div class="profile-section-card profile-section-card-wide">
+<h5><u>Academic Service</u></h5>
+Associate Editor, <i>Electrophoresis</i> (Wiley) (starting in 2027)<br>
+Program Committee Member, MicroTAS (2026-2029)<br>
+Technical Program Committee Member, IEEE-NANOMED (2025-2026)
+</div>
 </div>
 </div>

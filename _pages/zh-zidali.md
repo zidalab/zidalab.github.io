@@ -14,7 +14,7 @@ lang: zh
 </div>
 <div class="profile-summary">
 <h4><a href="{{ site.url }}{{ site.baseurl }}/zh/zidali/">李自达</a></h4>
-<b>副教授</b> <br>
+<b>副教授、研究员</b> <br>
 深圳大学生物医学工程学院<br>
 email: zidali AT szu.edu.cn<br>
 更多信息请见 <a href="https://scholar.google.com/citations?user=9s8iCB0AAAAJ&amp;hl=en" target="_blank">Google Scholar</a>、<a href="{{ site.url }}{{ site.baseurl }}/downloads/CV-Chinese.pdf" target="_blank">简历</a> 或 <a href="{{ site.url }}{{ site.baseurl }}/downloads/CV-English.pdf" target="_blank">CV</a>
@@ -66,14 +66,15 @@ Baxter Young Investigator Award First-Tier, Baxter Healthcare Inc.（2016）<br>
 </div>
 
 <div class="profile-section-card profile-section-card-wide">
-<h5><u>专家委员会成员 (Technical Program Committee)</u></h5>
-国际化学与生命科学微型化系统会议（MicroTAS，2026-2029）<br>
-第 18 届 IEEE 国际纳米 / 分子医学与工程会议（IEEE-NANOMED，2025-2026）
+<h5><u>学术服务</u></h5>
+《Electrophoresis》（Wiley）副主编（2027年起）<br>
+MicroTAS 国际会议 Program Committee 成员（2026–2029）<br>
+IEEE-NANOMED 国际会议 Technical Program Committee 成员（2025–2026）
 </div>
 
 <div class="profile-section-card profile-section-card-wide">
 <h5><u>期刊审稿</u></h5>
-PNAS, Nature Communications, Advanced Science, Cell Reports Medicine, Device, Analytical Chemistry, ACS Sensors, Lab on a Chip, npj Biosensing, IEEE Transactions on Biomedical Engineering, Sensors and Actuators B: Chemical, Analytica Chimica Acta, Advanced Functional Materials, Microsystems & Nanoengineering, Small Methods, Talanta, Biomicrofluidics, Analyst, Physics of Fluids, Sensors and Diagnostics
+PNAS, Nature Communications, Advanced Science, Cell Reports Medicine, Device, Analytical Chemistry, ACS Sensors, Lab on a Chip, npj Biosensing, Chemical Engineering Journal, IEEE Transactions on Biomedical Engineering, Sensors and Actuators B: Chemical, Analytica Chimica Acta, Advanced Functional Materials, Microsystems & Nanoengineering, Small Methods, Talanta, Biomicrofluidics, Analyst, Physics of Fluids, Sensors and Diagnostics
 </div>
 </div>
 </div>
