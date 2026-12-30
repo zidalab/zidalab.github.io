@@ -8,15 +8,6 @@
   highlight: 0
   news2:
 
-- title: "Spatially Multiplexed Label-Free Digital LAMP for Parallel Detection of Transplant-Associated Viruses"
-  image:
-  authors: Jiaying Zhu,<sup>#</sup> Zhenxu Huang,<sup>#</sup> Zixin Zheng,<sup>#</sup> Jitian Li, and <b>Zida Li</b><sup>*</sup>
-  description:
-  link:
-    url: https://doi.org/
-    display: Under revision (2027)
-  highlight: 0
-  news2:
 
 - title: "Droplet Digital Immunoassay Using Multi-Bead Encapsulation and Flow-Through Fluorescence Waveform Analysis"
   image:
@@ -24,7 +15,17 @@
   description:
   link:
     url: https://doi.org/
-    display: Under revision (2027)
+    display: Analytical Chemistry, in press (2027)
+  highlight: 0
+  news2:
+
+- title: "Spatially Multiplexed Label-Free Digital LAMP for Parallel Detection of Transplant-Associated Viruses"
+  image:
+  authors: Jiaying Zhu,<sup>#</sup> Zhenxu Huang,<sup>#</sup> Zixin Zheng,<sup>#</sup> Jitian Li, and <b>Zida Li</b><sup>*</sup>
+  description:
+  link:
+    url: https://doi.org/
+    display: Analytical Chemistry, under revision (2027)
   highlight: 0
   news2:
 
